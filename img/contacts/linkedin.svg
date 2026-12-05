@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="44" viewBox="0 0 200 44" role="img" aria-label="LinkedIn">
+  <rect width="200" height="44" rx="8" fill="#0A66C2"/>
+  <g transform="translate(20 11) scale(0.9167)"><path fill="#fff" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.5-2.25 3.1V21H9z"/></g>
+  <text x="122" text-anchor="middle" y="28" fill="#fff" font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="13" font-weight="bold" letter-spacing="1.5">LINKEDIN</text>
+</svg>

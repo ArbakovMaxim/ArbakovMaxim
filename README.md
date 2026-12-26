@@ -2,7 +2,7 @@
 <h3 align="center">To learn a little more about my modest self.</h3>
 <img align="right" alt="Coding" width="430" src='./img/cat.jpg' />
 
-### My CV :notebook: - [Arbakov Maxim CV](https://drive.google.com/file/d/1DXQY3TBjRwsyTZ5OC_rvCEbY0BYmOTq7/view?usp=drive_link)
+### My CV :notebook: - [Arbakov Maxim CV](https://drive.google.com/file/d/15Z0xzsE3tiUqYCuyg31xbhakSnsSU1N_/view?usp=drive_link)
 
 ### Contact with me:
 
